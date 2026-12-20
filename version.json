@@ -8,6 +8,6 @@
     "ربط إرجاع نقطة البيع بالفاتورة وعكس المخزون عند حذفها",
     "تصحيح كمية وقيمة المخزون في التقارير ولوحة القيادة"
   ],
-  "installerUrl": "https://github.com/GavanBadea/Y-ai/releases/download/v2.5.8/Y-ai-WMS-Setup-v2.5.8.exe",
+  "installerUrl": "https://github.com/GavanBadea/Y-ai/releases/download/V2.5.8/Y-ai-WMS-Setup-v2.5.8.exe",
   "mandatory": false
 }
